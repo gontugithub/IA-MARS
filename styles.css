@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap");
+
+:root {
+  --accent: #ff5c33;
+  --accent-soft: #ffa07a;
+  --text-main: #fff;
+  --text-soft: #c7c9d1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("https://mars.nasa.gov/system/news_items/main_images/9337_PIA25681-FigureA-web.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* TERMINAL ocupa toda la pantalla con transparencia */
+.terminal {
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 7, 11, 0.75);
+  border-radius: 0;
+  border: none;
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Barra tipo Mac */
+.browser-bar {
+  height: 55px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background: rgba(6, 11, 22, 0.85);
+  border-bottom: 1px solid #101521;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-right: 15px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red { background: #ff5f57; }
+.yellow { background: #ffbd2e; }
+.green { background: #28c840; }
+
+.window-title {
+  color: #d9d9d9;
+  font-size: 0.9rem;
+  margin-right: auto;
+}
+
+.error-label {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+/* CONTENIDO CENTRADO */
+.content {
+  flex: 1;
+  position: relative;
+  text-align: center;
+  padding: 5vh 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, 3.2rem); /* escala automática */
+  color: var(--accent);
+  letter-spacing: 0.15em;
+}
+
+.warning-icon {
+  width: clamp(60px, 12vw, 95px);
+  height: clamp(60px, 12vw, 95px);
+  margin: 25px auto;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(3px);
+}
+
+.warning-icon span {
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  color: var(--accent);
+}
+
+.subtitle {
+  color: var(--text-soft);
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  letter-spacing: 0.12em;
+  margin-top: 6px;
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: clamp(0.8rem, 2.2vw, 0.95rem);
+  color: #a0a6b7;
+}
+
+/* BOTÓN */
+.btn-retry {
+  margin-top: 35px;
+  padding: 0.8em 2em;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent-soft);
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  transition: 0.25s;
+  font-weight: 600;
+  font-size: clamp(0.85rem, 2.5vw, 1rem);
+}
+
+.btn-retry:hover {
+  background: var(--accent);
+  color: #05070b;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255, 92, 51, 0.6);
+}
+
+/* 📱 RESPONSIVE MEDIA QUERIES */
+@media (max-width: 768px) {
+  .browser-bar {
+    height: 45px;
+    padding: 0 10px;
+  }
+  .window-title {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .browser-bar {
+    height: 40px;
+  }
+  .error-label {
+    font-size: 0.7rem;
+    padding: 3px 8px;
+  }
+  .btn-retry {
+    width: 100%;
+    max-width: 280px;
+    margin: 25px auto 0;
+  }
+}
