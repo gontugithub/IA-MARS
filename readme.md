@@ -1,5 +1,8 @@
 # 📘 Evaluation and Selection of Generative AI Tools
 
+## Gonzalo Sánchez, Miguel Tort, Brent Vergote, Kylian Kennes, Siebe Verreth
+
+
 ## 1. Study of the Generative AI Tools Suitable for the Project
 
 For this project, several generative AI tools were evaluated. After testing their capabilities, **ChatGPT Premium** and **Microsoft Copilot** were selected as the most suitable.
